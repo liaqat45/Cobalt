@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cobalt — Intuitive Finance for Modern Businesses</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cobalt: '#2563eb',
+            'cobalt-dark': '#1d4ed8',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mockup-shadow { box-shadow: 0 20px 40px -14px rgba(0,0,0,0.25); }
+    .feature-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .feature-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fadeInUp { animation: fadeInUp 0.8s ease-out forwards; }
+  </style>
+</head>
+<body class="bg-white text-gray-900 dark:bg-gray-900 dark:text-white transition-colors duration-300">
+
+  <!-- Header / Navigation -->
+  <header class="py-4 px-6 md:px-12 flex justify-between items-center">
+    <div class="font-bold text-xl">Cobalt</div>
+    <div class="hidden md:flex space-x-8">
+      <a href="#features" class="hover:text-cobalt transition">Features</a>
+      <a href="#" class="hover:text-cobalt transition">Pricing</a>
+      <a href="#" class="hover:text-cobalt transition">Support</a>
+    </div>
+    <div class="flex items-center space-x-4">
+      <button class="hidden md:block text-sm font-medium">Sign In</button>
+      <button class="bg-cobalt hover:bg-cobalt-dark text-white px-5 py-2 rounded-lg transition">Join Waitlist</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="px-6 md:px-12 py-20 md:py-32 text-center max-w-5xl mx-auto">
+    <h1 class="text-4xl md:text-6xl font-extrabold mb-6 animate-fadeInUp">Unleash the power of intuitive finance</h1>
+    <p class="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-10 max-w-3xl mx-auto animate-fadeInUp" style="animation-delay: 0.2s;">
+      Say goodbye to outdated financial tools. Every small business owner, regardless of background, can now manage their business like a pro. Simple. Intuitive. And never boring.
+    </p>
+    <div class="flex flex-col sm:flex-row justify-center gap-4 mb-12 animate-fadeInUp" style="animation-delay: 0.4s;">
+      <button class="bg-cobalt hover:bg-cobalt-dark text-white font-medium px-8 py-3 rounded-lg transition transform hover:scale-105">Join the Waitlist</button>
+      <button class="border border-gray-300 dark:border-gray-600 hover:bg-gray-50 dark:hover:bg-gray-800 px-8 py-3 rounded-lg transition">Learn More</button>
+    </div>
+    <div class="mockup-shadow rounded-2xl overflow-hidden max-w-4xl mx-auto animate-fadeInUp" style="animation-delay: 0.6s;">
+      <img src="https://joincobalt.com/_next/image?url=%2F_static%2Fdashboard.png&w=3840&q=75" alt="Cobalt Dashboard" class="w-full" />
+    </div>
+  </section>
+
+  <!-- Feature Intro -->
+  <section class="px-6 md:px-12 py-16 bg-gray-50 dark:bg-gray-800">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-4">Who said finance has to be boring?</h2>
+      <p class="text-gray-600 dark:text-gray-300">Empowering you with effortless, intuitive financial control — so you can focus on what matters.</p>
+    </div>
+  </section>
+
+  <!-- Core Features -->
+  <section class="px-6 md:px-12 py-20">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl font-bold">Everything you need. Nothing you don’t.</h2>
+        <p class="text-gray-600 dark:text-gray-300 mt-4">Financial visibility and flexibility — all in one place.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12 items-center mb-24">
+        <div class="feature-card p-8 bg-white dark:bg-gray-800 rounded-xl shadow-md">
+          <h3 class="text-2xl font-bold mb-4">Insights at your fingertips</h3>
+          <p class="text-gray-600 dark:text-gray-300">All your data and finances in one place to provide quick answers and make decisions instantly.</p>
+        </div>
+        <div>
+          <img src="https://joincobalt.com/_next/image?url=%2F_static%2Fhand.png&w=3840&q=75" alt="App Hand" class="rounded-xl mockup-shadow w-full max-w-md mx-auto" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile App Section -->
+  <section class="px-6 md:px-12 py-20 bg-gray-50 dark:bg-gray-800">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold">Manage in real time</h2>
+        <p class="text-gray-600 dark:text-gray-300 mt-2">Full control of your business finances on the go.</p>
+      </div>
+      <div class="flex justify-center mb-8">
+        <img src="https://joincobalt.com/_static/mobile-app.svg" alt="Mobile App" class="h-20" />
+      </div>
+      <div class="bg-white dark:bg-gray-700 p-6 rounded-xl max-w-2xl mx-auto shadow">
+        <div class="space-y-4 text-sm">
+          <div class="flex justify-between items-center border-b pb-3">
+            <span class="font-medium">Cobalt • 2h ago</span>
+            <span class="text-gray-500">Monica is requesting a new card</span>
+            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">Virtual • $500/mo</span>
+          </div>
+          <div class="flex justify-between items-center border-b pb-3">
+            <span class="font-medium">Cobalt • 52m ago</span>
+            <span class="text-gray-500">Revenue increase alert</span>
+            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">+27% last 7 days</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-medium">Cobalt • Just now</span>
+            <span class="text-gray-500">Large expense alert</span>
+            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded">$2,487.92</span>
+          </div>
+        </div>
+      </div>
+      <p class="text-center mt-6 text-gray-500">Because, you know, it’s 2025.</p>
+    </div>
+  </section>
+
+  <!-- Alerts Section -->
+  <section class="px-6 md:px-12 py-20">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Important business alerts</h2>
+      <p class="text-gray-600 dark:text-gray-300 mb-8">Choose the alerts you need and receive them via email, mobile, or Slack. Review and take action in one click.</p>
+      <div class="flex justify-center">
+        <img src="https://joincobalt.com/_next/image?url=%2F_static%2Fkeyboard.png&w=3840&q=75" alt="Alerts Dashboard" class="rounded-xl max-w-md" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Integrations -->
+  <section class="px-6 md:px-12 py-20 bg-gray-50 dark:bg-gray-800">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Connect all your apps</h2>
+      <p class="text-gray-600 dark:text-gray-300 mb-8">Bring your data with our built-in integrations for accounting, revenue tools, and banking.</p>
+      <div class="flex flex-wrap justify-center gap-8 text-4xl">
+        <i class="fab fa-quickbooks text-cobalt"></i>
+        <i class="fab fa-stripe text-gray-700"></i>
+        <i class="fas fa-university text-green-600"></i>
+        <i class="fab fa-slack text-purple-500"></i>
+        <i class="fab fa-xero text-blue-500"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- Productivity -->
+  <section class="px-6 md:px-12 py-20">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">You’re in control</h2>
+      <p class="text-gray-600 dark:text-gray-300 text-lg">
+        Lightning fast. Shortcuts for everything. <br class="hidden md:block"/>
+        <kbd class="px-2 py-1 bg-gray-200 dark:bg-gray-700 rounded mx-1">Command+K</kbd> on Mac, 
+        <kbd class="px-2 py-1 bg-gray-200 dark:bg-gray-700 rounded mx-1">Ctrl+K</kbd> on Windows. Dark mode.
+      </p>
+    </div>
+  </section>
+
+  <!-- AI Assistant “Genius” -->
+  <section class="px-6 md:px-12 py-20 bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-gray-800 dark:to-gray-900 rounded-3xl mx-6 md:mx-12">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-4">Meet Genius</h2>
+      <p class="text-xl text-gray-700 dark:text-gray-300 mb-12">Your AI-powered financial co-pilot. Just ask.</p>
+
+      <div class="grid md:grid-cols-3 gap-8 mb-12">
+        <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow">
+          <div class="text-3xl mb-4">⚠️</div>
+          <h3 class="font-bold text-lg mb-2">Critical Balance Alerts</h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Get notified before you run out — so you’re never caught off guard.</p>
+        </div>
+        <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow">
+          <div class="text-3xl mb-4">📈</div>
+          <h3 class="font-bold text-lg mb-2">Smart Forecasting</h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Predict cash flow, revenue trends, and runway with AI precision.</p>
+        </div>
+        <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow">
+          <div class="text-3xl mb-4">💬</div>
+          <h3 class="font-bold text-lg mb-2">Chat-Based Q&A</h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Ask anything: “What were my top expenses last quarter?” — and get instant answers.</p>
+        </div>
+      </div>
+
+      <p class="text-gray-600 dark:text-gray-300 mb-8">With Genius by your side, navigating the financial maze becomes intuitive and effortless.</p>
+      <button class="bg-cobalt hover:bg-cobalt-dark text-white font-medium px-8 py-3 rounded-lg transition transform hover:scale-105">Try Genius Demo</button>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="px-6 md:px-12 py-24 text-center bg-gray-900 text-white rounded-t-3xl -mt-12 relative z-10">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6">See where financial automation can take your business.</h2>
+      <p class="text-2xl mb-10 font-light">The first financial tool you'll love. And the last one you'll ever need.</p>
+      <button class="bg-white text-gray-900 hover:bg-gray-100 font-medium px-10 py-4 rounded-lg text-lg transition transform hover:scale-105">Join the Waitlist</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="px-6 md:px-12 py-12 bg-gray-900 text-gray-400 text-sm">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center">
+      <div class="mb-6 md:mb-0">
+        <p>© 2025 Cobalt. All rights reserved.</p>
+        <p class="text-xs mt-2 max-w-md">
+          Cobalt is a financial technology company, not a bank. Banking services provided by our partner banks, Members FDIC.
+        </p>
+      </div>
+      <div class="flex space-x-6">
+        <a href="#" class="hover:text-white transition">Privacy Policy</a>
+        <a href="#" class="hover:text-white transition">Terms of Use</a>
+        <a href="#" class="hover:text-white transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Optional: Dark Mode Toggle (Bonus) -->
+  <script>
+    // Simple dark mode toggle
+    document.addEventListener('DOMContentLoaded', () => {
+      const toggleDarkMode = () => {
+        document.body.classList.toggle('dark');
+        localStorage.setItem('darkMode', document.body.classList.contains('dark'));
+      };
+
+      // Check for saved preference
+      if (localStorage.getItem('darkMode') === 'true') {
+        document.body.classList.add('dark');
+      }
+
+      // Add toggle button to header (optional)
+      const header = document.querySelector('header');
+      const toggleBtn = document.createElement('button');
+      toggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+      toggleBtn.className = 'ml-4 p-2 rounded hover:bg-gray-200 dark:hover:bg-gray-700';
+      toggleBtn.onclick = toggleDarkMode;
+      header.appendChild(toggleBtn);
+    });
+  </script>
+
+</body>
+</html>
